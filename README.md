@@ -45,6 +45,7 @@ Healthcare sensor technology startup (NIH/NSF/DoD funded). I lead software acros
 
 ## Current Projects
 
+- 🤖 **[ForwardAgentKit](https://github.com/herrkaefer/ForwardAgentKit)** (private) - Embed AI agents in native iOS and macOS apps — a Pi-powered Swift runtime with app-owned tools and skills, persistent conversations, and optional SwiftUI chat components.
 - 🤖 **[SwiftAgentCore](https://github.com/herrkaefer/SwiftAgentCore)** - Swift agent runtime with built-in tool execution, skill support, and a unified multi-provider LLM layer (OpenAI, Anthropic, Gemini, MiniMax, etc.) ![SPI](https://img.shields.io/badge/SPI-orange?style=flat-square&logo=swift&logoColor=white)
 - 🗂️ **[Mai](https://herrkaefer.github.io/mai-releases/)** - Native macOS Markdown library — A lightweight, pure-Swift alternative to Obsidian, powered by a native LLM agent (SwiftAgentCore) and tailored tools
 - ☃️ **[Snowman](https://github.com/herrkaefer/snowman)** - A standby home voice agent for Raspberry Pi with natural voice conversations (via OpenAI Realtime API or Gemini Live API), wake-word activation, local tools, and evolving memory
