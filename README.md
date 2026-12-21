@@ -45,6 +45,7 @@ Healthcare sensor technology startup (NIH/NSF/DoD funded). I lead software acros
 
 ## Current Projects
 
+- 🔬 **[Coverslip](https://github.com/herrkaefer/coverslip)** - Segment and count cells and nuclei in microscopy images, then export annotated images and per-cell measurements. Built with PyTorch, ONNX Runtime, and FastAPI. [Live demo](https://coverslip.up.railway.app/)
 - 🤖 **[ForwardAgentKit](https://github.com/herrkaefer/ForwardAgentKit)** (private) - Embed AI agents in native iOS and macOS apps — a Pi-powered Swift runtime with app-owned tools and skills, persistent conversations, and optional SwiftUI chat components.
 - 🤖 **[SwiftAgentCore](https://github.com/herrkaefer/SwiftAgentCore)** - Swift agent runtime with built-in tool execution, skill support, and a unified multi-provider LLM layer (OpenAI, Anthropic, Gemini, MiniMax, etc.) ![SPI](https://img.shields.io/badge/SPI-orange?style=flat-square&logo=swift&logoColor=white)
 - 🗂️ **[Mai](https://herrkaefer.github.io/mai-releases/)** - Native macOS Markdown library — A lightweight, pure-Swift alternative to Obsidian, powered by a native LLM agent (SwiftAgentCore) and tailored tools
