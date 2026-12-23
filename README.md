@@ -39,8 +39,6 @@ Healthcare sensor technology startup (NIH/NSF/DoD funded). I lead software acros
 - 📚 **[Tentix](https://tentix.app)** - Smart exam prep for Chicago Selective Enrollment & Academic Centers — AI-powered question bank with OCR scanning
 - 🌐 **[Kinspace](https://kinspace.life)** - Community platform for alterhuman identity exploration — messaging, profiles, AI-assisted content
 - 🎰 **[OddChips](https://oddchips.com)** - AI-powered apps platform with shared credit system
-- 🖨️ **[HappyPrint](https://happyprint.app)** - AI sticker generation meets print-on-demand — text prompt to physical stickers via Gelato
-- 📖 **[VibeDict](https://vibedict.com)** - Multilingual AI vocabulary notebook for macOS — definitions, translations & spaced repetition with Gemini
 - 📕 **[I Can Read Chinese](https://icanreadchinese.com)** - Chinese leveled reading platform for kids and learners
 
 ## Current Projects
